@@ -1,4 +1,4 @@
-<h1>Ola Sou o Juhan</h1>
+<h1>Ola Sou o Juhan 😁👍</h1>
 
 <img width="554" height="554" alt="image" src="https://github.com/user-attachments/assets/690a06b9-f568-49e6-8bfa-a6ab05a39b56" />
 
