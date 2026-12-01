@@ -4,14 +4,14 @@
 
 body {
     margin: 0;
-    padding: 0;
-    background-color: #f4f4f9; /* Cinza muito claro */
-    color: #333333;            /* Cinza escuro para o texto */
+    padding: 10;
+    background-color: #f4f4f9; 
+    color: #333333;            
 }
 
-/* Cabeçalho */
+
 header {
-    background-color: #2c3e50; /* Azul escuro sólido */
+    background-color: #2c3e50; 
     color: #ffffff;
     padding: 20px;
     text-align: center;
@@ -27,14 +27,14 @@ nav a {
     margin: 0 15px;
     font-weight: bold;
     padding: 8px 12px;
-    background-color: #34495e; /* Tom de azul levemente mais claro */
+    background-color: #34495e;
 }
 
 nav a:hover {
-    background-color: #1abc9c; /* Verde-água sólido ao passar o mouse */
+    background-color: #1abc9c;
 }
 
-/* Conteúdo Principal */
+
 main {
     max-width: 800px;
     margin: 30px auto;
@@ -42,10 +42,10 @@ main {
 }
 
 section {
-    background-color: #ffffff; /* Branco sólido */
+    background-color: #ffffff; 
     padding: 25px;
-    margin-bottom: 20px;
-    border-left: 5px solid #1abc9c; /* Detalhe sólido na lateral */
+    margin-bottom: 50px;
+    border-left: 5px solid #1abc9c;
 }
 
 h2 {
@@ -53,7 +53,7 @@ h2 {
     color: #2c3e50;
 }
 
-/* Rodapé */
+
 footer {
     background-color: #2c3e50;
     color: #ffffff;
@@ -62,17 +62,17 @@ footer {
     margin-top: 40px;
 }
 
-/* Botão de voltar ao topo */
+
 .btn-topo {
     display: inline-block;
     margin-top: 10px;
     padding: 10px 20px;
-    background-color: #e67e22; /* Laranja sólido */
+    background-color: #e67e22;
     color: #ffffff;
     text-decoration: none;
     font-weight: bold;
 }
 
 .btn-topo:hover {
-    background-color: #d35400; /* Laranja mais escuro ao passar o mouse */
+    background-color: #d35400;
 }
